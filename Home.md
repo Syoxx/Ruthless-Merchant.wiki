@@ -5,7 +5,6 @@
 * Name des Branches ist Art der Arbeit und zugehöriger Name des Tasks vom Scrumboard
 z.B.: [Feature]PlayerClass
 * Falls mehrere Entwickler an einem Feature arbeiten eigene Branches erstellen
-* 
 
 ## Mergen in den Develop Branch:
 * zuerst Develop Branch in den eigenen Branch mergen
