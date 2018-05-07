@@ -9,6 +9,7 @@ z.B.: [Feature]PlayerClass
 ## Mergen in den Develop Branch:
 * zuerst Develop Branch in den eigenen Branch mergen
 * falls keine Fehler aufgetreten sind anschließend in Develop pushen
+* nur bei abgeschlossener Arbeit
 
 ## Master Branch:
 * In den Master Branch wird nur vom Lead gemerged außer anders angeordnet
