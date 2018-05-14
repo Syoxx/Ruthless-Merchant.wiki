@@ -58,19 +58,7 @@ if (x==y)                       // Falsch
 for (int i = 0; i < 100; ++i)   // Richtig
 for (int i=0 ; i<100 ; ++i)     // Falsch
 ```
-
-# Benennung
-1. Wir verwenden [camelCase](https://de.wikipedia.org/wiki/Binnenmajuskel#Programmiersprachen) für protected und private fields und verwenden, wenn möglich readonly. Verwenden Sie auch [camelCase](https://de.wikipedia.org/wiki/Binnenmajuskel#Programmiersprachen) für Parameter.
-2. Verwenden Sie keine Unterstrich-Präfix für Member-Variablen, z.B. _foo
-3. Wir verwenden [PascalCasing](https://de.wikipedia.org/wiki/Binnenmajuskel#Programmiersprachen), um alle unsere public Variablen, Properties, Funktionen (einschließlich Konstruktor), Klassen, Interfaces, Structs und Enum-Typen (z.B. `Color.Red, Enum.Type`) zu benennen.
-4. Interfaces beginnen immer mit einem großen „I“, daher IFoo
-Schlüsselwörter
-5. Wir geben immer die Sichtbarkeit an, auch wenn es die Voreinstellung ist (z.B. `private string foo` nicht `string foo`). Die Sichtbarkeit sollte der erste Modifikator sein (daher `public abstract` nicht `abstract public`).
-6. Wir verwende das Schlüsselwort `this.` nur wenn notwendig.
-7. Wir verwenden bei der Angabe des Datentyps niemals das Schlüsselwort `var`
-8. Wir entfernen alle ungenutzten namespace imports (using)
-9. Namespace Importe (usings) sollten am Anfang der Datei angegeben werden, außerhalb von Namensraumdeklarationen.
-10. Catch Blöcke sind NIEMALS leer! Fehler werden bereinigt oder ausgegeben!
+4. **Catch Blöcke sind NIEMALS leer! Fehler werden bereinigt oder ausgegeben!**
 
 ```c#
 try
@@ -83,6 +71,19 @@ catch(Exception ex)
 }
 ```
  
+
+# Benennung
+1. Wir verwenden [camelCase](https://de.wikipedia.org/wiki/Binnenmajuskel#Programmiersprachen) für protected und private fields und verwenden, wenn möglich readonly. Verwenden Sie auch [camelCase](https://de.wikipedia.org/wiki/Binnenmajuskel#Programmiersprachen) für Parameter.
+2. Verwenden Sie keine Unterstrich-Präfix für Member-Variablen, z.B. _foo
+3. Wir verwenden [PascalCasing](https://de.wikipedia.org/wiki/Binnenmajuskel#Programmiersprachen), um alle unsere public Variablen, Properties, Funktionen (einschließlich Konstruktor), Klassen, Interfaces, Structs und Enum-Typen (z.B. `Color.Red, Enum.Type`) zu benennen.
+4. Interfaces beginnen immer mit einem großen „I“, daher IFoo
+Schlüsselwörter
+5. Wir geben immer die Sichtbarkeit an, auch wenn es die Voreinstellung ist (z.B. `private string foo` nicht `string foo`). Die Sichtbarkeit sollte der erste Modifikator sein (daher `public abstract` nicht `abstract public`).
+6. Wir verwende das Schlüsselwort `this.` nur wenn notwendig.
+7. Wir verwenden bei der Angabe des Datentyps niemals das Schlüsselwort `var`
+8. Wir entfernen alle ungenutzten namespace imports (using)
+9. Namespace Importe (usings) sollten am Anfang der Datei angegeben werden, außerhalb von Namensraumdeklarationen.
+
 # Dateiorganisation
 1. Quelldateien sollten nur einen öffentlichen Typ enthalten, wobei bei Bedarf mehrere interne Typen erlaubt sind.
 2. Quelldateien sollten den Namen des öffentlichen Typs in der Datei erhalten.
