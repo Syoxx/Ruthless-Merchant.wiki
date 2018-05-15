@@ -164,3 +164,27 @@ namespace MyNamespace
 }
 ```
 
+# Code Dokumentation
+
+Mindestens alle öffentlichen Funktionen sollten eine Dokumentation (summary) besitzen. Durch das eintippen von drei Slashs über einer Funktion wird in Visual Studio automatisch eine summray erstellt.
+ 
+```c#
+public class Foo   
+{  
+    /// <summary>Public stuff about the method</summary>  
+    /// <param name=”bar”>What a neat parameter!</param>  
+    public void MyMethod(int bar)  
+    {  
+       //...
+    }  
+}  
+```
+
+Wichtige Code-Fragmente können ggf. mit einen Kommentar versehen werden, dabei ist zu beachten, dass der Kommentar wenn möglich über der entsprechenden Zeile steht.
+```c#
+    //Create object to access Internet resources   
+    WebClient myClient = new WebClient();   
+        
+    if(whatEver)
+      SomeCode(); // Stuff about this singleline statement.
+```
