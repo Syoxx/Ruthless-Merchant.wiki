@@ -5,6 +5,8 @@
 
 # Git-Conventions:
 
+Seit einem Update bei GitHub benötigen Authentifizierungen bei einem Push das HTTPS/1.2 Protokoll. Falls es also Probleme beim pushen gibt, wird dies wahrscheinlich die Fehlerquelle sein. Um das zu lösen, sollte ein Visual Studio update dieses lösen, da dadurch Git und das zugehörige Git-Modul Git-Credential-Manager zu HTTPS/1.2 upgedated wird.
+
 ## Allgemein:
 * Für jedes Feature/jeden Bugfix ein neuer Branch
 * Name des Branches ist Art der Arbeit und zugehöriger Name des Tasks vom Scrumboard
