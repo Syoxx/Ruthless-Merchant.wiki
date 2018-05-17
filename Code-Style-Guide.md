@@ -70,7 +70,10 @@ catch(Exception ex)
 	//fix error, throw ex or output ex;
 }
 ```
- 
+5. Verwendete **kein Console.WriteLine()** im Unity-Projekt verwendet stattdessen [Debug.Log()](https://docs.unity3d.com/ScriptReference/Debug.Log.html);  
+```c#
+Debug.Log("SomeErrorMessage");
+```
 
 # Benennung
 1. Wir verwenden [camelCase](https://de.wikipedia.org/wiki/Binnenmajuskel#Programmiersprachen) für protected und private fields und verwenden, wenn möglich readonly. Verwenden Sie auch [camelCase](https://de.wikipedia.org/wiki/Binnenmajuskel#Programmiersprachen) für Parameter.
@@ -83,6 +86,8 @@ Schlüsselwörter
 7. Wir verwenden bei der Angabe des Datentyps niemals das Schlüsselwort `var`
 8. Wir entfernen alle ungenutzten namespace imports (using)
 9. Namespace Importe (usings) sollten am Anfang der Datei angegeben werden, außerhalb von Namensraumdeklarationen.
+10. Einfache und Sinnvolle Bezeichnungen wählen  
+11. **Alle Bezeichnungen und wenn möglich auch die Kommentare auf Englisch verfassen.**
 
 # Dateiorganisation
 1. Quelldateien sollten nur einen öffentlichen Typ enthalten, wobei bei Bedarf mehrere interne Typen erlaubt sind.
