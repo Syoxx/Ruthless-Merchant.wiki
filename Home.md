@@ -8,7 +8,7 @@ Git-Commits, Klassennamen, Trello-Karten, etc. sind alle auf Englisch zu schreib
 
 # Unity:
 
-Unity Version 2018.1
+Unity Version 2018.1.2f1
 
 # Visual Studio:
 
