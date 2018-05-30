@@ -13,6 +13,6 @@ Hier befindet sich das Wiki für Game-Design innerhalb der Links könnt ihr euch
 
 # Mechaniken
 # Das diegetische Interface
-# Lore
+[Lore](https://github.com/Syoxx/Ruthless-Merchant/wiki/Lore)
 
 
