@@ -16,7 +16,7 @@ In diesen Ordner kommen die Materialien für die verschiedenen Assets.
 * 3DMaterials: Hier befinden sich Materialien, die als Oberfläche für 3D-Assets dienen.
 * Shaders: Sämtliche Shader-Scripts befinden sich in diesem Ordner
 ## Models
-In diesen Ordner kommen sämtliche 3D-Dateien wie fbx.
+In diesen Ordner kommen sämtliche 3D-Dateien wie fbx. Bitte darauf achten, dass Unity dazu tendiert eigene Material-Ordner zu erstellen, welche später nicht mehr benötigt werden.
 ## Prefabs
 In diesen Ordner kommen Prefabs, die von den Designern zum World-Building verwendet werden können.
 ## Scenes
