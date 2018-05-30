@@ -1,9 +1,11 @@
 # Departments (Organisatorisch)
+[Producing](https://github.com/Syoxx/Ruthless-Merchant/wiki/Producing-Department)
+
 [Code](https://github.com/Syoxx/Ruthless-Merchant/wiki/Code-Department)
 
-[Game Design](https://github.com/Syoxx/Ruthless-Merchant/wiki/Code-Department)
+[Game Design](https://github.com/Syoxx/Ruthless-Merchant/wiki/Game-Design-Department)
 
-[Art](https://github.com/Syoxx/Ruthless-Merchant/wiki/Code-Department)
+[Art](https://github.com/Syoxx/Ruthless-Merchant/wiki/Art-Department)
 
 
 # Wiki
