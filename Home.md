@@ -11,6 +11,6 @@
 # Wiki
 [Code](https://github.com/Syoxx/Ruthless-Merchant/wiki/Code-Wiki)
 
-[Game Design](https://github.com/Syoxx/Ruthless-Merchant/wiki/Game-Design-Wiki)
+[Game Design](https://github.com/Syoxx/Ruthless-Merchant/wiki/Game-Design)
 
 [Art](https://github.com/Syoxx/Ruthless-Merchant/wiki/Art-Wiki)
