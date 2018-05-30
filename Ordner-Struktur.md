@@ -1,5 +1,5 @@
 Das Unity-Projekt beeinhaltet viele verschieden Ordner. Jeder Ordner ist für ein bestimmtes Datei-Format reserviert oder für Dateien mit bestimmten Funktionen. Die hier beschrieben Ordner können noch weitere Unterordner für einzelne Features oder Feature-Gruppen besitzen. Zum Beispiel kann man im Sprites Ordner einen Unterordner für einen bestimmten Partikel-Effekt erstellen, falls dieser mehrere Sprites beinhaltet.
-
+Überschriften sind die Überordner, die direkt im Assets-Ordner ansteuerbar sind und Listenpunkte stellen deren Unterordner dar.
 ## 2D-Assets
 in diese Ordner kommen sämtliche 2-dimensionalen Assets wie png- oder jpeg-files. 2D-Assets sind nochmal in 2 unterordner geteilt.
 * Sprites: 2D-Assets, die für UI oder Partikel-Effekte gedacht sind. Diese Assets haben meist einen transparenten Background.
