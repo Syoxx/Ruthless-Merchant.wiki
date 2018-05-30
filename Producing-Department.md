@@ -10,3 +10,6 @@ Jeder hat die Möglichkeit sich **insgesamt zwei Wochen** (also zweimal Mittwoch
 
 Die Urlaubsanmeldungen sind **schriftlich **bei den Leads rechtzeitig, das bedeutet **2 Tage vorher**, einzureichen.
 Krankmeldungen sind auch so früh wie möglich zu erklären.
+
+# Organigramm
+
