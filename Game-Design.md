@@ -1,7 +1,7 @@
 Hier befindet sich das Wiki für Game-Design innerhalb der Links könnt ihr euch die verschiedenen Informationen holen
 
 ***
-[Die Welt](https://github.com/Syoxx/Ruthless-Merchant/wiki/Die-Welt)
+[Setting](https://github.com/Syoxx/Ruthless-Merchant/wiki/Setting)
 
 ***
 
