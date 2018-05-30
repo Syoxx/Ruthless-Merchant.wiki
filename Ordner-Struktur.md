@@ -1,8 +1,8 @@
 Das Unity-Projekt beeinhaltet viele verschieden Ordner. Jeder Ordner ist für ein bestimmtes Datei-Format reserviert oder für Dateien mit bestimmten Funktionen. Die hier beschrieben Ordner können noch weitere Unterordner für einzelne Features oder Feature-Gruppen besitzen. Zum Beispiel kann man im Sprites Ordner einen Unterordner für einen bestimmten Partikel-Effekt erstellen, falls dieser mehrere Sprites beinhaltet.
 
 * 2D-Assets: in diese Ordner kommen sämtliche 2-dimensionalen Assets wie png- oder jpeg-files. 2D-Assets sind nochmal in 2 unterordner geteilt.
- * Sprites: 2D-Assets, die für UI oder Partikel-Effekte gedacht sind. Diese Assets haben meist einen transparenten Background.
- * Textures: 2D-Assets, die als Textur für 3D-Modelle gedacht sind. Diese Assets sind fast nie transparent. Diese Ordner beinhaltet auch Normal- oder Occlusion-Maps.
+* * Sprites: 2D-Assets, die für UI oder Partikel-Effekte gedacht sind. Diese Assets haben meist einen transparenten Background.
+* Textures: 2D-Assets, die als Textur für 3D-Modelle gedacht sind. Diese Assets sind fast nie transparent. Diese Ordner beinhaltet auch Normal- oder Occlusion-Maps.
 * Animation: In diesen Ordner kommt alles, was Animations-Spezifisch ist.
  * Animations: In diesen Ordner kommen die tatsächlichen Animations-Files, wie Idle, Walk oder Attack.
  * Animators: In diesen Ordner kommen alle Animator-Controller-Files. Da meist jedes animierte Objekt einen einzelnen Animator-Controller besitzt kann man hier wahrscheinlich auf weitere Unterordner verzichten.
