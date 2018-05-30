@@ -1,3 +1,7 @@
+[Zurück](https://github.com/Syoxx/Ruthless-Merchant/wiki/Die-Urahnen)
+
+***
+
 Die Imperialisten sind ein sehr religiöses Volk, das die Kraft der [Urahnen](https://github.com/Syoxx/Ruthless-Merchant/wiki/Die-Urahnen) fürchtet und sie als Heilige betrachten.
 Haben Gesetze und Richtlinien und basieren auf dem Glauben an die Erbauer. Geführt werden sie von einem Rat aus religiösen Persönlichkeiten, die Gesetze festlegen.
 Sie leben in den zur Heiligen Stadt umfunktionierten großen Tempel-Ruinen der Erbauer. Im Zentrum der Basis steht eine eigens für die Erbauer errichtete Statue. Die eigenen Gebäude sind aus Stein gefertigt und mit Ornamenten und Fresken verziert. Orientiert sich an Griechisch und Römischer Kultur. Sehen sich selbst als die einzig wahren Nachfahren der Urahnen, tragen gut geschmiedete Rüstungen und schmuckvolle Helme mit Symbolen, die sich ableiten von Runen aus den Ruinen. Um als Held anerkannt zu werden, veranstalten die Imperialisten Götter-Spiele, bei denen Anwärter in einer Art Arena gegeneinander antreten.
