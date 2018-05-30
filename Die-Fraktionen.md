@@ -1,3 +1,4 @@
+[Zurück](https://github.com/Syoxx/Ruthless-Merchant/wiki/Game-Design)
 ### Imperialisten:
 Sehr religiös, fürchten die Kraft der [Urahnen](https://github.com/Syoxx/Ruthless-Merchant/wiki/Die-Urahnen) und betrachten sie als Heilig.
 Haben Gesetze und Richtlinien und basieren auf dem Glauben an die Erbauer. Geführt werden sie von einem Rat aus religiösen Persönlichkeiten, die Gesetze festlegen.
