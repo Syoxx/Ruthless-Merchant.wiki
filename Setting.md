@@ -1,4 +1,7 @@
 [Zurück](https://github.com/Syoxx/Ruthless-Merchant/wiki/Game-Design)
+
+***
+
 Vision-Artwork: (Aktuell noch Platzhalter. Wird noch durch richtige Grafik ersetzt)
 ![Inspiration](https://i.pinimg.com/originals/90/69/c0/9069c059941ef7fc9bbd113f0e7e534b.jpg)
 
