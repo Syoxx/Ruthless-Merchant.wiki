@@ -1,3 +1,3 @@
 # Producing
 ## Phase 1, 2 und 3
-![ProducingAllePhasen](https://srhk-my.sharepoint.com/:i:/g/personal/11007325_stud_hochschule-heidelberg_de/ESO2TDfKUSdIgynHXoheYWYBqHlkrVTnUr8C5HfLFWPC1Q?e=UhotZx)
+![ProducingAllePhasen](https://srhk-my.sharepoint.com/personal/11007325_stud_hochschule-heidelberg_de/_layouts/15/onedrive.aspx?id=%2Fpersonal%2F11007325%5Fstud%5Fhochschule%2Dheidelberg%5Fde%2FDocuments%2FWiki%2DDateien%2FFolie3%2EJPG&parent=%2Fpersonal%2F11007325%5Fstud%5Fhochschule%2Dheidelberg%5Fde%2FDocuments%2FWiki%2DDateien&slrid=6e386c9e%2De0e0%2D5000%2Dbc7b%2Dbe83ef1186e8)
