@@ -1,3 +1,7 @@
+[Zurück](https://github.com/Syoxx/Ruthless-Merchant/wiki/Game-Design)
+
+***
+
 Bei den Urahnen handelt es sich um ein technologisch hoch entwickeltes Volk. Woher sie genau stammen und woher sie all ihr Wissen nahmen, ist unbekannt. Vielleicht kamen sie einst aus einem fernen Land. Nach der Zerstörung ihrer Heimat erbauten sie hoch im Himmel eine gewaltige schwebende Insel und lebten dort weiter.
 Viel ist nicht über die Urahnen bekannt. Ihre größte Erfindung waren jedoch die Kreaturen.
 Eigentlich als biomechanische Waffen zur Verteidigung der Insel gezüchtet, waren die Kreaturen letztendlich der Grund, weshalb die Urahnen schließlich untergingen.
