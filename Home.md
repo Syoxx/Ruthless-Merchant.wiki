@@ -9,6 +9,8 @@
 
 
 # Wiki
+[Producing](https://github.com/Syoxx/Ruthless-Merchant/wiki/Producing-Wiki)
+
 [Code](https://github.com/Syoxx/Ruthless-Merchant/wiki/Code-Wiki)
 
 [Game Design](https://github.com/Syoxx/Ruthless-Merchant/wiki/Game-Design)
