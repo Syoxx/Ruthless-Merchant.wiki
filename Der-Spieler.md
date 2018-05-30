@@ -1,3 +1,4 @@
+[Zurück](https://github.com/Syoxx/Ruthless-Merchant/wiki/Game-Design)
 ### Verhalten:
 Ist „grauer“ Charakter, keine eindeutige Sympathie für eine der Fraktionen; skrupellos und misstrauisch; charismatisch und überzeugend; zielstrebig und egoistisch, kreativer Denker; stark
 ### Fähigkeiten:
