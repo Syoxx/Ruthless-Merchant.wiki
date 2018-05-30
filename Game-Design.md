@@ -11,8 +11,8 @@ Hier befindet sich das Wiki für Game-Design innerhalb der Links könnt ihr euch
 [Gameplay](https://github.com/Syoxx/Ruthless-Merchant/wiki/Das-Gameplay)
 ***
 
-# Die Mechaniken
+# Mechaniken
 # Das diegetische Interface
-# Die Lore
+# Lore
 
 
