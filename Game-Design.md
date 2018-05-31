@@ -16,6 +16,6 @@ Hier befindet sich das Wiki für Game-Design innerhalb der Links könnt ihr euch
 [Interface](https://github.com/Syoxx/Ruthless-Merchant/wiki/Interface)
 ***
 
-[Narration](https://github.com/Syoxx/Ruthless-Merchant/wiki/Lore)
+[Narration](https://github.com/Syoxx/Ruthless-Merchant/wiki/Narration)
 
 
