@@ -9,6 +9,7 @@ Ziel des Spielers ist es, durch langfristiges Handeln mit beiden Fraktionen, sei
  
 ### Mechaniken
 Stützpunkte einnehmen → Ähnlich wie in einem Moba laufen von der Hauptstadt aus in festen zeitlichen Abständen Wellen von Soldaten jeder Fraktion in Richtung eines noch nicht eingenommenen Stützpunktes. Dort kämpfen sie gegen den dort stationierten Helden und die Soldaten der anderen Fraktion. Kreaturen können auch Stützpunkte angreifen. Wurde ein Stützpunkt von Kreaturen überrannt, dann müssen diese erst besiegt werden, bevor eine andere Fraktion wieder diesen Stützpunkt beherrschen kann.
-    Beispielbild:
+    
+Beispielbild:
 Heldensystem → Jede Fraktion besitzt neben Soldaten Helden. Diese bewachen die Stützpunkte der Fraktion und stellen für die regulären Soldaten ein starkes Hindernis dar. Fällt der Held eines Stützpunktes oder besetzt einen neuen, rücken die Helden der dahinter liegenden Stützpunkte nach. Zudem können neue Helden in der Stadt erscheinen, welche leere Punkte der hintersten Linien besetzen und tendenziell stärker sind als die bisher vorhandenen. 
 Ruf und Ansehen-System → Im Laufe des Spiels erhält der Spieler Ansehen, in dem er erfolgreich handelt. Dieser Ruf-Wert hat Auswirkungen auf die Welt: Zu Beginn werden starke Helden den Handel mit dem Spieler verweigern oder weigern sich, schwierige Quests anzunehmen. Je mehr Ruf der Spieler besitzt, desto besser kann mit Helden und Fraktionen interagiert werden. 
