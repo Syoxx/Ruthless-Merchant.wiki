@@ -1,4 +1,4 @@
-[Zurück](https://github.com/Syoxx/Ruthless-Merchant/wiki/Die-Urahnen)
+[Zurück](https://github.com/Syoxx/Ruthless-Merchant/wiki/Game-Design)
 
 ***
 ![](https://user-images.githubusercontent.com/25249629/40777810-2d7a4d4c-64cf-11e8-8eb8-d50a14b2357b.jpg)
