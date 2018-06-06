@@ -5,7 +5,7 @@ Alle gefundenen Bugs landen zuerst im _Bug-Pool_.
 
 Wurde der Bug von der zur Behebung zuständigen Person zur Kenntnis genommen, trägt diese sich auf der Karte ein und verschiebt sie nach _Acknowledged_.
 
-Sobald die eingetragene Person beginnt den Bug zu beheben, wird die Karte von Acknowledged in _In-Progress_ verschoben.
+Sobald die eingetragene Person beginnt den Bug zu beheben, wird die Karte von _Acknowledged_ in _In-Progress_ verschoben.
 
 Ist der Bug behoben, wird die Karte von der Person, die den Bug bearbeitet hat, in _In-Review_ verschoben.
 
