@@ -1,4 +1,4 @@
-For a "World Map" those steps should be exucted.
+For a "World Map" those steps should be executed.
 
 1. Create a 2-nd camera. Change in Unity GUI (of a camera) projection to "orthographic.
 2. Adjust the size and the height of the camera to capture the whole map
