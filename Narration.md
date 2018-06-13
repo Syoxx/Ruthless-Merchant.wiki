@@ -9,3 +9,4 @@ Hier finden sich die Links zu allen Geschichten und Beschreibungen über die Wel
 * [Die Urahnen](https://github.com/Syoxx/Ruthless-Merchant/wiki/Die-Urahnen)
 * [Freidenker](https://github.com/Syoxx/Ruthless-Merchant/wiki/Freidenker)
 * [Imperialisten](https://github.com/Syoxx/Ruthless-Merchant/wiki/Imperialisten)
+* [Ruinen](https://github.com/Syoxx/Ruthless-Merchant/wiki/Die-Ruinen)
