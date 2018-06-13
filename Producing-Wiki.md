@@ -8,12 +8,12 @@
 * Inventarsystem
 * Karte
 
-## Feature-Paket 2 (14.06.2018 - 28.06.2018)
+## Feature-Paket 2 (20.06.2018 - 28.06.2018)
 * NPC-Verhalten
 * Questsystem
 * Kampfsystem (nur NPC)
 
-## Feature-Paket 3 (28.06.2018 - 12.07.2018)
+## Feature-Paket 3 (04.07.2018 - 12.07.2018)
 * Rufsystem
 * Crafting-System (Tränke)
 * Handelsposten + Schnellreise
