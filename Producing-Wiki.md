@@ -17,5 +17,5 @@
 * Ruf-System
 * Crafting-System (Tränke)
 * Handelsposten + Schnellreise
-* Kamp-System (Spieler)
+* Kampf-System (Spieler)
 * Karte (militärisch)
