@@ -9,3 +9,4 @@ Die Spielwelt ist Elysia, eine fliegende große Insel, die zwischen den Wolken s
 
 Flora: 
 ![](https://user-images.githubusercontent.com/25249629/41344079-896caf10-6f00-11e8-9ed7-a547a6807f00.jpg)
+![](https://user-images.githubusercontent.com/25249629/41349783-4753c4a4-6f11-11e8-8580-a83e5a3ee560.jpg)
