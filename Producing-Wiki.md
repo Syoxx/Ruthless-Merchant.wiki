@@ -1,12 +1,12 @@
 # Feature-Pakete
 ## Feature-Paket 1 (30.05.2018 - 14.06.2018)
-* Movement (Laufen, Springen, Rennen)
-* Interaktionen
-* Menü
-* Testszene
-* Handeln + Feilschen
-* Inventar-System
-* Karte
+* ☑ Movement (Laufen, Springen, Rennen)
+* ☑ Interaktionen
+* ☑ Menü
+* ☑ Testszene
+* ☐ Handeln + Feilschen
+* ☐ Inventar-System
+* ☐ Karte
 
 ## Feature-Paket 2 (20.06.2018 - 28.06.2018)
 * NPC-Verhalten
