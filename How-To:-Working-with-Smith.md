@@ -1,4 +1,4 @@
-Der Schmied erlaubt es dem Spieler, freigeschaltete Rezepte umzusetzen indem man Materialien dafür opfert.\n
+Der Schmied erlaubt es dem Spieler, freigeschaltete Rezepte umzusetzen indem man Materialien dafür opfert./n
 ![](https://user-images.githubusercontent.com/23120851/41961047-aa967c6a-79f1-11e8-91b3-4c02283e0440.png)\n
 Um ein Objekt zu einem Schmied werden zu lassen gibt man ihm das "Smith" scipt. Dieses Script erbt von dem Civillian Script (somit auch von NPC).\n\n
 
