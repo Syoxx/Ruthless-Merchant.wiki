@@ -4,7 +4,7 @@
 * ☑ Interaktionen
 * ☑ Menü
 * ☑ Testszene
-* ☐ Handeln + Feilschen
+* ☑ Handeln + Feilschen
 * ☑ Inventar-System
 * ☑ Karte
 
@@ -15,7 +15,7 @@
 
 ## Feature-Paket 3 (04.07.2018 - 12.07.2018)
 * ☐ Ruf-System
-* ☐ Crafting-System (Tränke)
+* ☑ Crafting-System (Tränke)
 * ☐ Handelsposten + Schnellreise
 * ☐ Kampf-System (Spieler)
 * ☐ Karte (militärisch)
