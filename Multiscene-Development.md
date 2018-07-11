@@ -1,5 +1,5 @@
 ### What?
-Aufteilung des Inhaltes eines Unity Projektes in mehrere separate Szenen die dann gelichzeitig angezeigt werden können. Jede Szene stellt vergleichsweise zu Photoshop oder GIMP eine eigene "Schicht" dar (In diesem Fall sind sie jedoch logischerweise dreidimensional).
+Aufteilung des Inhaltes eines Unity Projektes in mehrere separate Szenen die dann gelichzeitig angezeigt werden können. Jede Szene stellt vergleichsweise zu Photoshop oder GIMP eine eigene "Schicht" in 3D dar.
 ### Why?
 * Bessere und saubere Strukturierung
 * Zeitoptimierung beim Debuggen (bspw. muss der Art Content nicht jedes mal geladen werden wenn man im Editor etwas testen will)
