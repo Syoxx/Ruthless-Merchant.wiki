@@ -7,3 +7,5 @@
 [QuestManager - How to use](https://github.com/Syoxx/Ruthless-Merchant/wiki/Questing-System---How-to-use)
 
 [Builds from Build Server](https://1drv.ms/f/s!AidEAXI4K-swhHPIiHvn5R6Cr7QY)
+
+[Multiscene Development](https://github.com/Syoxx/Ruthless-Merchant/wiki/Multiscene-Development)
