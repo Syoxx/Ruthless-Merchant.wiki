@@ -13,6 +13,7 @@ Aufteilung des Inhaltes eines Unity Projektes in mehrere separate Szenen die dan
 ## Notwendige Änderungen
 * Wichtige Klassen die von jeder Szene aus zugreifbar sein sollten (bspw. Player, Inventory, etc) müssen ein Singleton besitzen.
 * Um Szenen zu laden wird ausschließlich die Methode "LoadSceneAdditively" bzw. "UnLoadScene" im Singleton des Main_SceneManagers benutzt.
+* Es muss spezifiziert werden wo Objekte instanziert werden sollen. Sonst werden diese in der "Main" Szene instanziert.
 
 ## Beispiel:
 
