@@ -1,3 +1,4 @@
+## Basics
 ### What?
 Aufteilung des Inhaltes eines Unity Projektes in mehrere separate Szenen die dann gelichzeitig angezeigt werden können. Jede Szene stellt vergleichsweise zu Photoshop oder GIMP eine eigene "Schicht" in 3D dar.
 ### Why?
@@ -9,6 +10,10 @@ Aufteilung des Inhaltes eines Unity Projektes in mehrere separate Szenen die dan
 * Lichter scheinen auf alle Objekte mit den spezifizierten Layer Bezeichnungen. Somit muss eine Szene nicht notwendigerweise ein eigenes Licht beinhalten.
 * Um an Objekte oder Variablen anderer Szenen zu gelangen müssen diese als statisch definiert werden. Wenn ein Objekt statisch definiert wird müssen dessen Variablen nicht notwendigerweise auch noch statisch sein, da diese anhand der Objektinstanz zugreifbar sind.
 
-### Beispiel:
+## Notwendige Änderungen
+* Wichtige Klassen die von jeder Szene aus zugreifbar sein sollten (bspw. Player, Inventory, etc) müssen ein Singleton besitzen.
+* Um Szenen zu laden wird ausschließlich die Methode "LoadSceneAdditively" bzw. "UnLoadScene" im Singleton des Main_SceneManagers benutzt.
+
+## Beispiel:
 
 ![MultiSceneDevelopment](https://user-images.githubusercontent.com/23099365/42566829-18e33d5e-8508-11e8-9d72-54a4069dd368.jpg)
