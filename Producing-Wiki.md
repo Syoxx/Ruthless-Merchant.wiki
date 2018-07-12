@@ -16,6 +16,8 @@
 ## Feature-Paket 3 (04.07.2018 - 12.07.2018)
 * ☐ Ruf-System
 * ☑ Crafting-System (Tränke)
-* ☐ Handelsposten + Schnellreise
+* ☐ Schnellreise
 * ☐ Kampf-System (Spieler)
 * ☑ Karte (militärisch)
+
+* ☐ Handelsposten (Nicht Gamescom)
