@@ -10,12 +10,12 @@
 
 ## Feature-Paket 2 (20.06.2018 - 28.06.2018)
 * ☑ NPC-Verhalten
-* ☐ Quest-System
-* ☐ Kampf-System (nur NPC)
+* ☑ Quest-System
+* ☑ Kampf-System (nur NPC)
 
 ## Feature-Paket 3 (04.07.2018 - 12.07.2018)
 * ☐ Ruf-System
 * ☑ Crafting-System (Tränke)
 * ☐ Handelsposten + Schnellreise
 * ☐ Kampf-System (Spieler)
-* ☐ Karte (militärisch)
+* ☑ Karte (militärisch)
