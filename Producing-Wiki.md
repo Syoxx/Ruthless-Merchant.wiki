@@ -14,10 +14,11 @@
 * ☑ Kampf-System (nur NPC)
 
 ## Feature-Paket 3 (04.07.2018 - 12.07.2018)
-* ☐ Ruf-System
+* ☑ Ruf-System
 * ☑ Crafting-System (Tränke)
-* ☐ Schnellreise
-* ☐ Kampf-System (Spieler)
+* ☑ Schnellreise
 * ☑ Karte (militärisch)
 
-* ☐ Handelsposten (Nicht Gamescom)
+## Niedrige Priorität:
+* ☐ Handelsposten 
+* ☐ Kampf-System (Spieler)
