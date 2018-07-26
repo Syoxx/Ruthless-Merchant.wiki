@@ -17,3 +17,5 @@
 [How-To: Quest Manger](https://github.com/Syoxx/Ruthless-Merchant/wiki/Questing-System---How-to-use)
 
 [How-To: Iron Deposit](https://github.com/Syoxx/Ruthless-Merchant/wiki/How-To:-Iron-Deposit)
+
+[How-To: Item Respawner](https://github.com/Syoxx/Ruthless-Merchant/wiki/How-To:-Item-Respawner)
