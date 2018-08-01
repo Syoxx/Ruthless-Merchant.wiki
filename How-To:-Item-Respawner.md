@@ -1,11 +1,16 @@
-Der Item Respawner kann an eine beliebige Stelle gesetzt werden.
+Die Prefabs befinden sich im Ordner Prefabs/Items/ItemSpawner
 
-Es gibt ein Feld in welches ein Prefab des zu spawnenden Items eingesetzt werden muss.
+1. Item Respawner irgendwo in die Szene setzen, die Position von ihm ist nicht wichtig
 
-Bei Spawn Locations muss die Anzahl der gewünschten Spawn Locations angegeben werden und in diese Spawn Locations anschließend in die erzeugte liste eingetragen werden.
+2. Das Prefab des zu spawnenden Items muss in das Feld von "Item to Spawn" gesetzt werden
 
-Das Spawn Location prefab befindet sich im gleichen ordner wie der Item Respawner. In dem dazugehörigen script muss auch noch ein Verweis auf das zu spawnende Item angelegt werden.
 
-Die Spawn Location muss an den gewünschten Ort gesetzt werden, wo Items gespawned werden sollen.
+3. Die maximale Anzahl der Items die gleichzeitig existieren sollen einstellen
 
-Man braucht mindestens genauso viele Spawn Locations wie man maximale Items zum spawnen zulässt
+4. Die Respawnzeit einstellen (Alle x Sekunden wird gechecked ob ein/mehrere Item/s gespawned werden soll/en)
+
+5. Gewünschte Anzahl an Spawn Locations setzen. Hierbei ist die Position wichtig, da die Items auf die Position der Spawn Locations gesetzt werden. Eine Spawn Location kann maximal ein Item beinhalten.
+
+6. Das Prefab des zu spawnenden Items in das dazugehörige Feld im Script bei den Spawn Locations setzen
+
+7. Im Item Respawner die genaue Anzahl der Spawn Locations einstellen. Anschließend die entsprechenden Spawn Locations GameObjects in die entstandene Liste eintragen
