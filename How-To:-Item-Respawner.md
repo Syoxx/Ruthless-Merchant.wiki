@@ -2,6 +2,8 @@ Die Prefabs befinden sich im Ordner Prefabs/Items/ItemSpawner
 
 1. Item Respawner irgendwo in die Szene setzen, die Position von ihm ist nicht wichtig
 
+![PrefabLocation](https://i.imgur.com/zTKKClk.jpg)
+
 2. Das Prefab des zu spawnenden Items muss in das Feld von "Item to Spawn" gesetzt werden
 
 ![ItemToSpawn](https://i.imgur.com/tOoOMxr.jpg)
