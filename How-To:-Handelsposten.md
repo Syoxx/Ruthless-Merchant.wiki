@@ -4,7 +4,7 @@ Damit jeder Aussenposten einen Handelsposten haben kann, und damit entsprechende
    - Dieses Prefab enthält 16 'TradePosts' (deaktiviert) und ihre jeweiligen 'Upgrader'.
    - Jeder Upgrader muss den richtigen OutpostIndex (1 - 16) haben und der jeweilige (deaktivierte) TradePost muss zugewiesen sein.
 
-2. Bestätigen, dass der Spieler ein "TempUpgradeDialogue" (Assets/Prefabs/TradingPoint/TradingPosts/TempUpgradeDialogue.prefab) besitzt.
+2. Bestätigen, dass der Spieler ein (deaktiviertes) "TempUpgradeDialogue" (Assets/Prefabs/TradingPoint/TradingPosts/TempUpgradeDialogue.prefab) besitzt.
    - "TempUpgradeDialogue" auf den Player ziehen.
    - Dem Player Script dieses "TempUpgradeDialogue" zuweisen.
 
