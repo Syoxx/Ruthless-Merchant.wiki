@@ -6,7 +6,7 @@ Damit jeder Aussenposten einen Handelsposten haben kann, und damit entsprechende
 
 2. Bestätigen, dass der Spieler ein (deaktiviertes) "TempUpgradeDialogue" (Assets/Prefabs/TradingPoint/TradingPosts/TempUpgradeDialogue.prefab) besitzt.
    - "TempUpgradeDialogue" auf den Player ziehen.
-   - Dem Player Script dieses "TempUpgradeDialogue" zuweisen.
+   - Dem Player Script dieses "TempUpgradeDialogue" im Feld "OutpostUpgradeDialogue" zuweisen.
 
 3. Dafür sorgen, dass "TeleportPoints" (Assets/Prefabs/Teleport/TeleportPoints.prefab) in der Szene ist.
 
