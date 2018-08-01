@@ -8,6 +8,8 @@ Damit jeder Aussenposten einen Handelsposten haben kann, und damit entsprechende
    - "TempUpgradeDialogue" auf den Player ziehen.
    - Dem Player Script dieses "TempUpgradeDialogue" zuweisen.
 
-3. Sicherstellen, dass der Spieler das aktuelle "Map_Canvas" besitzt.
+3. Dafür sorgen, dass "TeleportPoints" (Assets/Prefabs/Teleport/TeleportPoints.prefab) in der Szene ist.
+
+4. Sicherstellen, dass der Spieler das aktuelle "Map_Canvas" (Assets/Prefabs/Map/Map_Canvas.prefab) besitzt.
    - "Map_Canvas" aufklappen und schauen, ob 16 MapButtons vorhanden sind.
-   - (falls nicht: Map_Canvas löschen und erneut "Map_Canvas" (Assets/Prefabs/Map/Map_Canvas.prefab) auf den Player ziehen.)
+   - Jedes Button hat einen TeleportManager script, welches als 'destination' einen der "TeleportPoints" von Schritt 3 braucht (z.B. benötigt dass Teleport Skript von 'MapButtonIm1' (bzw vom 'ButtonImage' dieses MapButtons) den TeleportPoint 'ImperialistPortMain').
