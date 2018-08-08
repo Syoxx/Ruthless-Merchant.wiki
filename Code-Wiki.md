@@ -21,3 +21,5 @@
 [How-To: Item Respawner](https://github.com/Syoxx/Ruthless-Merchant/wiki/How-To:-Item-Respawner)
 
 [How-To: Handelsposten](https://github.com/Syoxx/Ruthless-Merchant/wiki/How-To:-Handelsposten)
+
+[How-To: OutOfBounds Respawn](https://github.com/Syoxx/Ruthless-Merchant/wiki/How-To:-Out-Of-Bounds-Respawn)
