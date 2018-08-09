@@ -8,6 +8,6 @@ Das Script setzt den Spieler an den nächstgelegenen Respawn Punkt, wenn er in K
 
 * Das Script "Respawn Logic" an den Player zufügen
 
-* TriggerTag und RespawnPointTag setzen, falls diese noch leer sind
+* TriggerTag und RespawnPointTag, sowie die Zeit die das aus bzw. ein Faden dauern soll, setzen, falls diese noch leer sind
 
 * bei Fade Image das vorhin erstelle Bild hinzufügen
