@@ -5,7 +5,7 @@ Nutzung:
 
 * In der Klasse in der man die Funktion aufruft, braucht man eine Variable vom Typ "Image". Diese muss in Unity das Kindobjekt von einem Canvas sein
 * Wenn das Image z.b. img heißt wird die Funktion aufgerufen per
-`img.FadingWithCallback(alpha, fadeDuration, delegate{ "something to do"});`
+`img.FadingWithCallback(alpha, fadeDuration, delegate{do stuff});`
 * alpha ist der gewünschte alpha wert, 1 für deckend, 0 für transparent
 * fadeTime ist die Zeit wie lange das Faden dauern soll
 * in delegate kommt in die {} was ausgeführt werden soll, wenn das faden beendet wurde
