@@ -7,14 +7,14 @@ Nutzung:
 * Wenn das Image z.b. img heißt wird die Funktion aufgerufen per
 `img.FadingWithCallback(alpha, fadeDuration, delegate{ "something to do"});`
 * Wenn man z.b. will, dass der ein Bild eingefaded wird, der Spieler anschließend teleportiert wird und danach das Bild wieder ausgefaded wird sollte der Code wie folgt aussehen:
-`img.FadingWithCallback(alpha, fadeDuration, delegate
+`img.FadingWithCallback(alpha, fadeDuration, delegate`
 
-{ transform.position = desiredPosition;
+`{ transform.position = desiredPosition;`
 
-img.FadingWithCallback(alpha, fadeDuration, delegate
+`img.FadingWithCallback(alpha, fadeDuration, delegate`
 
-{ Debug.Log("Done fading");
+`{ Debug.Log("Done fading");`
 
-});
+`});`
 
-});`
+`});`
