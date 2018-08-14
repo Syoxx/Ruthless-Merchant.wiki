@@ -23,3 +23,5 @@
 [How-To: Handelsposten](https://github.com/Syoxx/Ruthless-Merchant/wiki/How-To:-Handelsposten)
 
 [How-To: OutOfBounds Respawn](https://github.com/Syoxx/Ruthless-Merchant/wiki/How-To:-Out-Of-Bounds-Respawn)
+
+[How-To: Fading](https://github.com/Syoxx/Ruthless-Merchant/wiki/How-To:-Fading)
