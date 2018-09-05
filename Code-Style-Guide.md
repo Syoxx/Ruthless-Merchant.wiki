@@ -1,4 +1,4 @@
-# Allgemeine Formatierung  
+## Allgemeine Formatierung  
 1. Wir verwenden Klammern im [Allman-Style](https://de.wikipedia.org/wiki/Einr%C3%BCckungsstil), wobei jede Klammer in einer neuen Zeile beginnt. Ein einzeiliger Anweisungsblock kann ohne geschweifte Klammern auskommen, aber der Block muss auf seiner eigenen Zeile richtig eingerückt sein und darf nicht in andere Anweisungsblöcke geschachtelt sein, die geschweifte Klammern verwenden.  
 Die Klammern können automatisch mit Visual Studio formatiert werden (auch im Nachhinein) gehe dazu auf:   
 **Tools > Options > Text Editor > [Language, C#] > Formatting > New Lines** und hake alle Boxen an.  
@@ -75,7 +75,7 @@ catch(Exception ex)
 Debug.Log("SomeErrorMessage");
 ```
 
-# Benennung
+## Benennung
 1. Wir verwenden [camelCase](https://de.wikipedia.org/wiki/Binnenmajuskel#Programmiersprachen) für protected und private fields und verwenden, wenn möglich readonly. Verwenden Sie auch [camelCase](https://de.wikipedia.org/wiki/Binnenmajuskel#Programmiersprachen) für Parameter.
 2. Verwenden Sie keine Unterstrich-Präfix für Member-Variablen, z.B. _foo
 3. Wir verwenden [PascalCasing](https://de.wikipedia.org/wiki/Binnenmajuskel#Programmiersprachen), um alle unsere public Variablen, Properties, Funktionen (einschließlich Konstruktor), Klassen, Interfaces, Structs und Enum-Typen (z.B. `Color.Red, Enum.Type`) zu benennen.
@@ -89,7 +89,7 @@ Schlüsselwörter
 10. Einfache und Sinnvolle Bezeichnungen wählen  
 11. **Alle Bezeichnungen und wenn möglich auch die Kommentare auf Englisch verfassen.**
 
-# Dateiorganisation
+## Dateiorganisation
 1. Quelldateien sollten nur einen öffentlichen Typ enthalten, wobei bei Bedarf mehrere interne Typen erlaubt sind.
 2. Quelldateien sollten den Namen des öffentlichen Typs in der Datei erhalten.
 3. Verzeichnisnamen sollten nach dem verwendeten Namensraum für die darin enthalten Klasse benannt werden. 
@@ -169,7 +169,7 @@ namespace MyNamespace
 }
 ```
 
-# Code Dokumentation
+## Code Dokumentation
 
 Mindestens alle öffentlichen Funktionen sollten eine Dokumentation (summary) besitzen. Durch das eintippen von drei Slashs über einer Funktion wird in Visual Studio automatisch eine summray erstellt.
  
